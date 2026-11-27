@@ -5,9 +5,9 @@ import "./globals.css";
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://example.com";
-const SITE_TITLE = "Fake Name Generator – Free Random Fake Name Generator for USA, UK & Italy";
+const SITE_TITLE = "Fake Name Generator – Free Random Name Generator";
 const SITE_DESCRIPTION =
-  "Generate fake names for free with AI. Fake name generator for USA, UK, Italy, Canada, Australia, Germany, France, Spain, Brazil, Japan, India and more. Choose male or female, select a country, and instantly generate random fake names. Fake names generator for any gender, quantity 1 to 50.";
+  "Generate fake names for free with AI. Choose male or female names, select a country, and instantly create realistic names for your projects.";
 
 export const metadata: Metadata = {
   title: SITE_TITLE,
